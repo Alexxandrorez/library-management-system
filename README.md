@@ -45,11 +45,12 @@
 
 ### 1. База даних (Docker)
 
-Проєкт використовує PostgreSQL, запущений у контейнері. 
+Проєкт використовує PostgreSQL, запущений у контейнері.  
 Оскільки проєкт налаштований на порт **5433**, використовуйте наступну команду для запуску контейнера:
 
 ```bash
 docker run --name library-db -e POSTGRES_USER=postgres -e POSTGRES_PASSWORD=1234 -e POSTGRES_DB=library_db -p 5433:5432 -d postgres
+```
 
 ### 2. Запуск додатку
 
